@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">HatuaAI logo: a footprint inside a diamond</title>
+  <path d="M32 2 62 32 32 62 2 32Z" fill="#0b6e4f"/>
+  <path d="M32 9 55 32 32 55 9 32Z" fill="none" stroke="#08a045" stroke-width="1.5" opacity=".7"/>
+  <path d="M33.5 27c5.2.3 7.6 4.6 7 9.9-.6 5.6-3.7 10.7-8.6 10.6-4.6-.1-6.3-4.2-5.4-8.4.6-2.8 2.2-4.4 2.3-6.9.1-2.9 1.6-5.4 4.7-5.2Z" fill="#ffd166"/>
+  <circle cx="27.6" cy="21.6" r="2.9" fill="#ffd166"/>
+  <circle cx="33.4" cy="18.8" r="2.5" fill="#ffd166"/>
+  <circle cx="38.4" cy="19.8" r="2.1" fill="#ffd166"/>
+  <circle cx="42" cy="22.8" r="1.8" fill="#ffd166"/>
+  <circle cx="44" cy="26.6" r="1.5" fill="#ffd166"/>
+</svg>

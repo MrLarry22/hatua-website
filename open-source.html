@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Source &amp; Digital Public Good Architecture — HatuaAI</title>
+  <meta name="description" content="HatuaAI's MIT open-source repository, HL7 FHIR R4 and KHIS/DHIS2 interoperability, and Digital Public Good roadmap." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36" />
+        <span>Hatua<span class="ai">AI</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="safeguarding.html">Safety &amp; Safeguarding</a></li>
+          <li><a href="open-source.html" aria-current="page">Open Source</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://github.com/MrLarry22/hatua-ai" target="_blank" rel="noopener">View GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-hero">
+      <div class="wrap narrow">
+        <span class="eyebrow">MIT License · HL7 FHIR R4 · Digital Public Good Standard</span>
+        <h1>Open Source &amp; Interoperability</h1>
+        <p class="lead">Designed from day one as an auditable Digital Public Good that plugs into national community health systems rather than creating data silos.</p>
+      </div>
+    </section>
+
+    <section class="section-white prose">
+      <div class="wrap narrow">
+        <h2>1. Open licensing &amp; board commitment</h2>
+        <p>
+          All HatuaAI source code, clinical rules, biostatistical evaluation scripts, and future trained model weights are published under the OSI-approved <strong>MIT License</strong> at <a href="https://github.com/MrLarry22/hatua-ai" target="_blank" rel="noopener">github.com/MrLarry22/hatua-ai</a>. Caregiver guides and training materials are released under <strong>Creative Commons Attribution 4.0 (CC BY 4.0)</strong>.
+        </p>
+
+        <h2>2. Repository components (v0.4.0)</h2>
+        <ul>
+          <li><code>app/</code> — Zero-framework, offline-first Progressive Web App (&lt;1 MB shell), MediaPipe 33-landmark pose engine, 28-feature kinematic extractor, interactive 4-profile pose simulator, and bilingual caregiver play plans.</li>
+          <li><code>server/</code> — Zero-dependency Node 22 HTTP &amp; HL7 FHIR R4 gateway with SQLite WAL + PostgreSQL 15+ schema migrations, RBAC, PII/video firewall, immutable audit log, and <code>&lt;5</code> small-cell suppression.</li>
+          <li><code>dashboard/</code> — Real-time county referral management dashboard with 30-day completion tracking (OC1), gender parity monitoring (EQ2), CSV, FHIR Bundle, and KHIS/DHIS2 <code>dataValueSet</code> exports.</li>
+          <li><code>tools/evaluate.mjs</code> — Reproducible STARD-2015 CLI computing Bland–Altman limits, sensitivity/specificity with Wilson 95% confidence intervals, and System Usability Scale (SUS) scores.</li>
+        </ul>
+
+        <h2>3. Standards &amp; national health-system alignment</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Standards implemented in HatuaAI v0.4.0</caption>
+            <thead>
+              <tr><th>Standard / System</th><th>Implementation status</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HL7 FHIR R4 (<code>Observation</code> &amp; <code>ServiceRequest</code>)</td>
+                <td><span class="tag tag-built">Built</span> UCUM degree ROM components, triage tier coding, urgent 14-day referral <code>ServiceRequest</code> bundle, and <code>/fhir/metadata</code> endpoint.</td>
+              </tr>
+              <tr>
+                <td>KHIS / DHIS2 Aggregate Reporting</td>
+                <td><span class="tag tag-built">Built</span> Automated monthly Community Health Unit <code>dataValueSet</code> JSON export (<code>/api/v1/exports/dhis2</code>).</td>
+              </tr>
+              <tr>
+                <td>Kenya eCHIS / Community Health Toolkit (CHT)</td>
+                <td><span class="tag tag-planned">Designed for</span> Uses eCHIS household child IDs and FHIR R4 payloads; live test-environment exchange scheduled for Months 7–9 with county/MoH approval.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>4. Verify locally in 60 seconds</h2>
+        <p>Clone the repository and run the 26-test automated verification suite with Node.js 22+:</p>
+        <p><code>git clone https://github.com/MrLarry22/hatua-ai.git &amp;&amp; cd hatua-ai &amp;&amp; npm test &amp;&amp; npm start</code></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 <span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span> · <a href="index.html">Home</a> · <a href="safeguarding.html">Child Safeguarding</a> · <a href="privacy.html">Privacy Notice</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

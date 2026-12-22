@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Child Safeguarding &amp; Clinical Safety — HatuaAI</title>
+  <meta name="description" content="HatuaAI's clinical safety guardrails, STARD-2015 validation pathway, and child safeguarding commitments." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36" />
+        <span>Hatua<span class="ai">AI</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="safeguarding.html" aria-current="page">Safety &amp; Safeguarding</a></li>
+          <li><a href="open-source.html">Open Source</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://app.hatua-ai.org/app/index.html" target="_blank" rel="noopener">Try Live App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-hero">
+      <div class="wrap narrow">
+        <span class="eyebrow">Do No Harm · Clinical Governance · Child Protection</span>
+        <h1>Child Safeguarding &amp; Clinical Safety</h1>
+        <p class="lead">Built so an uncertain video never masks a vulnerable child, and no caregiver is ever left without clear, safe, stigma-free guidance.</p>
+      </div>
+    </section>
+
+    <section class="section-white prose">
+      <div class="wrap narrow">
+        <div class="callout">
+          <h2>Screening Aid — Not a Diagnostic Medical Device</h2>
+          <p>HatuaAI supports Community Health Promoters to identify children who warrant timely clinical evaluation. It never assigns a medical diagnosis (such as cerebral palsy) and never replaces examination by a registered physiotherapist, occupational therapist, or physician.</p>
+        </div>
+
+        <h2>1. Hard-coded clinical safety guardrails</h2>
+        <ul>
+          <li><strong>Fail-safe quality gate:</strong> If fewer than 30 valid frames or &lt;60% full-body core landmarks are visible, HatuaAI returns <code>INCONCLUSIVE</code> — never a false-reassuring <code>GREEN</code>.</li>
+          <li><strong>Deterministic red-flag floor:</strong> Any reported loss of previously gained skills (regression) or any non-optional WHO milestone past the 99th-percentile window triggers <code>RED</code> referral regardless of video score.</li>
+          <li><strong>Preterm correction &amp; surveillance:</strong> Infants born before 37 weeks are assessed against corrected gestational age up to 24 months while remaining flagged for 4-week close surveillance.</li>
+          <li><strong>Safe, non-forcing home guidance:</strong> Every caregiver home-activity sheet prominently instructs families in English and Kiswahili <em>never to force a stiff limb straight</em> and to stop immediately if a child experiences pain or seizures.</li>
+          <li><strong>Clinical threshold governance:</strong> All screening thresholds live in <code>app/screening.js</code> and require dual sign-off from engineering and our clinical physiotherapy lead.</li>
+        </ul>
+
+        <h2>2. Child safeguarding commitments</h2>
+        <ul>
+          <li><strong>Zero tolerance for child harm or exploitation:</strong> All team members, researchers, and CHP trainers sign the HatuaAI Child Safeguarding Code of Conduct aligned with UNICEF safeguarding standards and Kenya's Children Act, 2022.</li>
+          <li><strong>No unapproved child filming:</strong> Pre-approval usability testing uses dolls or consenting adult volunteers only. Real children are screened for research strictly after accredited Ethics Review Committee (ERC) approval, NACOSTI licensing, County Director of Health authorisation, and written caregiver consent.</li>
+          <li><strong>Dignity &amp; anti-stigma communication:</strong> CHPs are trained to discuss results privately, using neutral, hopeful language focused on supporting the child's movement rather than diagnostic labels.</li>
+          <li><strong>24-hour incident escalation:</strong> Any safeguarding concern is reported within 24 hours to our Safeguarding Focal Point (<span class="placeholder">{PLACEHOLDER: Safeguarding Focal Person &amp; Contact}</span>) and statutory county child-protection authorities.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 <span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span> · <a href="index.html">Home</a> · <a href="privacy.html">Privacy Notice</a> · <a href="open-source.html">Open Source</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

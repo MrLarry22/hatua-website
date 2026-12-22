@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy &amp; Data Protection — HatuaAI</title>
+  <meta name="description" content="How HatuaAI protects children's privacy through on-device AI, pseudonymisation, and compliance with Kenya's Data Protection Act, 2019." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36" />
+        <span>Hatua<span class="ai">AI</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="safeguarding.html">Safety &amp; Safeguarding</a></li>
+          <li><a href="open-source.html">Open Source</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://app.hatua-ai.org/app/index.html" target="_blank" rel="noopener">Try Live App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-hero">
+      <div class="wrap narrow">
+        <span class="eyebrow">Kenya Data Protection Act, 2019 · UNICEF Data Principles</span>
+        <h1>Privacy &amp; Child Data Protection Notice</h1>
+        <p class="lead">Children's health and movement data deserves the highest level of technical and legal protection. Video of a child never leaves the screening phone.</p>
+      </div>
+    </section>
+
+    <section class="section-white prose">
+      <div class="wrap narrow">
+        <p>
+          <span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span> ("HatuaAI", "we") designs and operates HatuaAI in alignment with <strong>Kenya's Data Protection Act, 2019</strong>, the Data Protection (General) Regulations, and UNICEF's Policy on Personal Data Protection.
+        </p>
+
+        <h2>1. Data minimisation: what we never collect or transmit</h2>
+        <ul>
+          <li><strong>No child videos or photos uploaded:</strong> All 33-landmark pose estimation runs locally in random-access memory (RAM) on the Community Health Promoter's smartphone via WebAssembly/GPU. Raw video frames and landmark coordinate arrays are discarded immediately after computing joint-angle percentiles.</li>
+          <li><strong>No child or caregiver names:</strong> Both the PWA client and the server ingestion firewall (<code>validateScreening</code>) actively reject payloads containing fields such as <code>name</code>, <code>childName</code>, <code>caregiverName</code>, <code>phone</code>, <code>video</code>, or <code>landmarks</code>, plus enforce a hard 256 KB HTTP payload limit.</li>
+        </ul>
+
+        <h2>2. What is recorded (only after informed caregiver consent)</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Summary of data elements processed in HatuaAI</caption>
+            <thead>
+              <tr><th>Data element</th><th>Purpose</th><th>Retention &amp; protection</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pseudonymous Child ID (eCHIS / household register code)</td>
+                <td>Link referral slip to community health follow-up without exposing identity</td>
+                <td>Role-restricted county database; encrypted in transit (HTTPS/TLS)</td>
+              </tr>
+              <tr>
+                <td>Age in months, optional gestation weeks, sex, Community Health Unit</td>
+                <td>Apply WHO milestone windows, preterm age correction, and equity disaggregation</td>
+                <td>Small-cell suppression (&lt;5) enforced on all public aggregate reports</td>
+              </tr>
+              <tr>
+                <td>Milestone answers, caregiver red flags, derived joint ROM percentiles (P5/P95) &amp; triage tier</td>
+                <td>Explainable referral decision support and clinical audit recomputation</td>
+                <td>Append-only tamper-protected server audit log tracks all access</td>
+              </tr>
+              <tr>
+                <td>Anonymous consent acceptance/refusal counter</td>
+                <td>Monitor caregiver acceptability (MEL indicator OC6)</td>
+                <td>Zero child fields stored when consent is declined</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>3. Lawful basis &amp; caregiver rights</h2>
+        <p>
+          Processing is grounded in <strong>explicit, informed parental/caregiver consent</strong> read aloud in English or Kiswahili prior to screening. Caregivers are clearly informed that declining HatuaAI screening never affects their child's access to routine healthcare.
+        </p>
+        <p>
+          Under Kenya's Data Protection Act, 2019, parents and legal guardians have the right to request access to, correction of, or deletion of their child's pseudonymous screening record through their Community Health Unit or by contacting our Data Protection Focal Point at <span class="placeholder">{PLACEHOLDER: privacy@hatua-ai.org}</span>.
+        </p>
+
+        <h2>4. Regulatory registration &amp; DPIA</h2>
+        <dl class="facts">
+          <dt>Data Controller / Processor</dt>
+          <dd><span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span></dd>
+          <dt>ODPC Registration No.</dt>
+          <dd><span class="placeholder">{PLACEHOLDER: ODPC Registration Certificate Number — prior to child pilot}</span></dd>
+          <dt>Data Protection Officer / Lead</dt>
+          <dd><span class="placeholder">{PLACEHOLDER: DPO Name &amp; Contact Email}</span></dd>
+          <dt>Last updated</dt>
+          <dd>December 2026</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 <span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span> · <a href="index.html">Home</a> · <a href="safeguarding.html">Child Safeguarding</a> · <a href="open-source.html">Open Source</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

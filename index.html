@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HatuaAI — Early detection for every child's next step</title>
+  <meta name="description" content="HatuaAI is an open-source, offline-first AI screening aid that helps Kenya's Community Health Promoters detect motor delay, cerebral palsy risk and joint contractures in children aged 0–5." />
+  <meta property="og:title" content="HatuaAI — Early detection for every child's next step" />
+  <meta property="og:description" content="Open-source, on-device computer vision and WHO milestone screening for early childhood motor disability." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b3d2e" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="status-banner" role="region" aria-label="Project status">
+    <div class="wrap">
+      <p><strong>Open-Source Prototype v0.4.0 Live:</strong> Full offline-first PWA, HL7 FHIR R4 backend &amp; county referral dashboard passing 26 automated tests. Screening aid — pre-clinical validation.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36" />
+        <span>Hatua<span class="ai">AI</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#tech">Technology</a></li>
+          <li><a href="#evidence">Evidence &amp; Roadmap</a></li>
+          <li><a href="safeguarding.html">Safety &amp; Safeguarding</a></li>
+          <li><a href="open-source.html">Open Source</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="https://app.hatua-ai.org/app/index.html" target="_blank" rel="noopener">Try Live App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">MIT Open Source · On-Device AI · Built in Kenya</span>
+        <h1>Early detection for <em>every child's next step.</em></h1>
+        <p class="lead">
+          <em>Hatua</em> means "step" in Kiswahili. HatuaAI turns the smartphone a Community Health Promoter already carries into a 3-minute, offline-first screening tool for motor delay, cerebral palsy risk, and preventable joint contractures in children aged 0–5.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-sun" href="https://app.hatua-ai.org/app/index.html" target="_blank" rel="noopener">Open Screening Prototype</a>
+          <a class="btn btn-ghost" href="https://app.hatua-ai.org/dashboard/index.html" target="_blank" rel="noopener">Explore County Dashboard</a>
+          <a class="btn btn-ghost" href="https://github.com/MrLarry22/hatua-ai" target="_blank" rel="noopener">GitHub Repository</a>
+        </div>
+      </div>
+      <img class="hero-mark" src="assets/img/logo.svg" alt="" aria-hidden="true" />
+    </section>
+
+    <!-- THE PROBLEM -->
+    <section id="problem">
+      <div class="wrap">
+        <span class="kicker">The local challenge</span>
+        <h2>Children with motor disabilities are identified years too late.</h2>
+        <p class="intro">
+          During the first 1,000 days of life, neuroplasticity is at its peak: timely positioning, guided play, and physiotherapy can prevent treatable muscle stiffness from becoming lifelong joint contractures. Yet paediatric rehabilitation specialists are concentrated in major urban hospitals, leaving rural and low-income households unseen until school age.
+        </p>
+        <div class="grid grid-3">
+          <div class="card stat">
+            <b>~3.3</b>
+            children per 1,000 in Africa live with cerebral palsy — among the highest burdens globally.
+            <span class="source">Source: PLOS Global Public Health meta-analysis, 2024</span>
+          </div>
+          <div class="card stat">
+            <b>~107,000</b>
+            Community Health Promoters (CHPs) visit Kenyan households equipped with smartphones under the national eCHIS programme.
+            <span class="source">Source: Kenya Ministry of Health community health reporting, 2023–2025</span>
+          </div>
+          <div class="card stat">
+            <b>0</b>
+            objective digital movement-screening tools in a CHP's pocket today to spot motor delay or early contractures during routine visits.
+            <span class="source">HatuaAI closes this last-mile gap</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section-white">
+      <div class="wrap">
+        <span class="kicker">How HatuaAI works</span>
+        <h2>Three minutes. One smartphone. Zero internet or child video uploads.</h2>
+        <div class="grid grid-4 steps">
+          <div class="card">
+            <h3>Consent &amp; Corrected Age</h3>
+            <p>The CHP reads a plain-language consent script in English or Kiswahili, enters a pseudonymous eCHIS household code (never the child's name), and records age — automatically adjusting expectations if born preterm (&lt;37 weeks).</p>
+          </div>
+          <div class="card">
+            <h3>WHO Milestones &amp; Flags</h3>
+            <p>Checks the six WHO Multicentre Growth Reference Study gross-motor windows alongside caregiver red-flag questions (stiffness, floppiness, one-sided preference, skill regression) and birth risk surveillance.</p>
+          </div>
+          <div class="card">
+            <h3>On-Device Pose AI</h3>
+            <p>Analyses 20–30 seconds of natural play directly on the phone's processor (33 body landmarks/frame), computing 5th–95th percentile joint range of motion and left-right asymmetry. Raw video is discarded immediately.</p>
+          </div>
+          <div class="card">
+            <h3>Actionable Triage &amp; FHIR Sync</h3>
+            <p>Delivers an explainable result with bilingual caregiver play guidance or a printable referral slip, then syncs an HL7 FHIR R4 record to the County Referral Dashboard when online.</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top:36px">Accessible, non-colour-dependent clinical triage tiers</h3>
+        <ul class="tiers">
+          <li class="tier tier-green">
+            <span class="tier-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
+              GREEN
+            </span>
+            <p><strong>On track today.</strong> Share age-appropriate play tips and re-screen at the next routine visit (or in 4 weeks if high-risk birth history).</p>
+          </li>
+          <li class="tier tier-amber">
+            <span class="tier-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M12 4L21 20H3L12 4z"/></svg>
+              AMBER
+            </span>
+            <p><strong>Monitor &amp; home plan.</strong> Provide guided, non-forcing bilingual play and positioning activities; re-screen in 4 weeks.</p>
+          </li>
+          <li class="tier tier-red">
+            <span class="tier-name">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l10 10-10 10L2 12z"/></svg>
+              RED
+            </span>
+            <p><strong>Urgent referral (≤ 2 weeks).</strong> Issue printable physiotherapy/paediatric referral slip and track attendance on the county queue.</p>
+          </li>
+          <li class="tier tier-inconclusive">
+            <span class="tier-name">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 4"/><circle cx="12" cy="17" r="1"/></svg>
+              INCONCLUSIVE
+            </span>
+            <p><strong>Safety gate.</strong> Low-visibility video never defaults to GREEN; prompts immediate re-recording in better light.</p>
+          </li>
+        </ul>
+
+        <figure class="diagram" aria-labelledby="arch-caption">
+          <svg viewBox="0 0 920 210" role="img" aria-labelledby="arch-title">
+            <title id="arch-title">HatuaAI privacy-preserving architecture from CHP phone to county health system</title>
+            <rect x="12" y="24" width="270" height="160" rx="16" fill="#eaf5ef" stroke="#0b6e4f" stroke-width="2"/>
+            <text x="30" y="54" font-family="system-ui,sans-serif" font-weight="700" font-size="15" fill="#0b3d2e">1. CHP Smartphone (Offline PWA)</text>
+            <text x="30" y="80" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• MediaPipe 33-pt Pose WASM/GPU</text>
+            <text x="30" y="102" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• Aspect-corrected P5–P95 ROM</text>
+            <text x="30" y="124" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• WHO milestones + preterm adjust</text>
+            <text x="30" y="152" font-family="system-ui,sans-serif" font-weight="700" font-size="12" fill="#a4161a">✗ Raw video discarded in RAM</text>
+
+            <path d="M288 104 H352" stroke="#0b6e4f" stroke-width="3" marker-end="url(#arr)"/>
+            <text x="294" y="92" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#0b6e4f">FHIR R4</text>
+
+            <rect x="358" y="24" width="265" height="160" rx="16" fill="#ffffff" stroke="#0b6e4f" stroke-width="2"/>
+            <text x="376" y="54" font-family="system-ui,sans-serif" font-weight="700" font-size="15" fill="#0b3d2e">2. HatuaAI FHIR &amp; Sync Gateway</text>
+            <text x="376" y="80" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• PII &amp; video rejection firewall</text>
+            <text x="376" y="102" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• Server triage audit recompute</text>
+            <text x="376" y="124" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• RBAC + immutable audit_log</text>
+            <text x="376" y="152" font-family="system-ui,sans-serif" font-size="12" fill="#4f5f57">Designed for eCHIS / CHT / HAPI</text>
+
+            <path d="M629 104 H688" stroke="#0b6e4f" stroke-width="3"/>
+
+            <rect x="694" y="24" width="214" height="160" rx="16" fill="#fff8e6" stroke="#c96a00" stroke-width="2"/>
+            <text x="710" y="54" font-family="system-ui,sans-serif" font-weight="700" font-size="15" fill="#0b3d2e">3. County &amp; Rehab Care</text>
+            <text x="710" y="80" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• Real-time RED queue</text>
+            <text x="710" y="102" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• 30-day clinic follow-up</text>
+            <text x="710" y="124" font-family="system-ui,sans-serif" font-size="13" fill="#14201b">• KHIS / DHIS2 export</text>
+            <text x="710" y="152" font-family="system-ui,sans-serif" font-size="12" fill="#6e4300">&lt;5 small-cell suppression</text>
+          </svg>
+          <figcaption id="arch-caption" class="small muted" style="margin-top:8px">
+            Privacy-by-design data flow: only pseudonymous codes, derived joint-angle summaries, and explainable triage tiers leave the device after caregiver consent.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FRONTIER TECH (BUILT TODAY VS 12-MONTH ROADMAP) -->
+    <section id="tech" class="dark">
+      <div class="wrap">
+        <span class="kicker">Frontier technology for low-resource health systems</span>
+        <h2>Auditable AI today. Infant-tuned models &amp; federated learning next.</h2>
+        <p class="intro">We state clearly what is running in code today versus what UNICEF Venture Fund support enables over the next 12 months.</p>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <span class="tag tag-built">Built in v0.4.0</span>
+            <h3>On-device computer vision</h3>
+            <p>MediaPipe Pose Landmarker (WebAssembly + GPU) extracts 33 landmarks per frame offline, with isotropic aspect-ratio correction and live framing guidance.</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-built">Built in v0.4.0</span>
+            <h3>Explainable safety rules &amp; ML kinematics</h3>
+            <p>Combines P5–P95 joint range-of-motion, bilateral asymmetry, angular velocity variability features, preterm age correction, and WHO milestone windows.</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-built">Built in v0.4.0</span>
+            <h3>HL7 FHIR R4 API &amp; KHIS/DHIS2</h3>
+            <p>Zero-bloat Node backend with SQLite/PostgreSQL migrations, FHIR <code>Observation</code> + urgent <code>ServiceRequest</code> bundles, RBAC, and DHIS2 <code>dataValueSet</code> export.</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-planned">Months 4–9 Roadmap</span>
+            <h3>Open Kenyan infant pose model</h3>
+            <p>Adult-trained pose models lose precision on young infants. We will fine-tune and openly publish an infant-calibrated pose and classifier model on consented, physiotherapist-labelled data.</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-planned">Months 7–12 Roadmap</span>
+            <h3>General Movements-inspired AI</h3>
+            <p>Temporal kinematic modelling of spontaneous fidgety movements in 3–5-month-old infants — the highest-sensitivity early predictor of cerebral palsy in clinical literature.</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-planned">Months 9–12 Roadmap</span>
+            <h3>Cross-county federated learning</h3>
+            <p>Privacy-preserving gradient updates across participating counties so screening models improve continuously without centralising sensitive child health data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER STORY -->
+    <section id="story">
+      <div class="wrap split">
+        <div>
+          <span class="kicker">Why we exist · Youth-led &amp; disability-inclusive</span>
+          <h2>Built by a founder who lived the delay.</h2>
+          <p>
+            HatuaAI was founded by <strong>Paul Lawrence</strong>, a Kenyan software engineer living with joint contractures and the first person from his family and village to attend university.
+          </p>
+          <p>
+            Growing up, Paul experienced first-hand how late recognition turns treatable early stiffness into lifelong physical limitation. HatuaAI is built alongside Community Health Promoters, paediatric physiotherapists, and caregivers so that where a child is born no longer determines whether their disability is caught in time.
+          </p>
+        </div>
+        <blockquote class="quote">
+          "No child should lose the chance to move comfortably, play with friends, or walk to school simply because nobody had the tool to notice early enough."
+          <footer>— Paul Lawrence, Founder &amp; CEO</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- EVIDENCE & 12-MONTH ROADMAP -->
+    <section id="evidence" class="section-white">
+      <div class="wrap">
+        <span class="kicker">Rigorous evaluation &amp; 12-month targets</span>
+        <h2>Measured honestly against clinical reference standards.</h2>
+        <div class="callout info">
+          <h3>Current prototype verification &amp; pre-pilot bench sprint</h3>
+          <p>
+            <strong>Software verification (complete):</strong> 26 automated unit and integration tests pass in CI covering 2D goniometry maths, preterm milestone logic, contracture &amp; hemiparesis kinematics, PII firewall, FHIR R4 serialization, and STARD-2015 biostatistics (<code>npm test</code>).<br/>
+            <strong>Bench &amp; usability sprint metrics (to be populated from measured runs):</strong> Adult goniometer validation across <span class="placeholder">{PLACEHOLDER: N volunteers}</span> yielded mean absolute angle error of <span class="placeholder">{PLACEHOLDER: X°}</span> at <span class="placeholder">{PLACEHOLDER: Y fps}</span> on <span class="placeholder">{PLACEHOLDER: Android device model}</span>; role-play usability testing with <span class="placeholder">{PLACEHOLDER: N CHPs}</span> achieved median duration <span class="placeholder">{PLACEHOLDER: Z min}</span> and SUS score <span class="placeholder">{PLACEHOLDER: SUS/100}</span>.
+          </p>
+        </div>
+
+        <div class="grid grid-4 timeline">
+          <div class="card">
+            <b>Months 1–3</b>
+            <h3>Ethics, Compliance &amp; v1.0</h3>
+            <p>ERC &amp; NACOSTI approvals, ODPC registration &amp; DPIA, Kiswahili caregiver video guides, and training 50 CHPs in <span class="placeholder">{PLACEHOLDER: County 1}</span>.</p>
+          </div>
+          <div class="card">
+            <b>Months 4–6</b>
+            <h3>600-Child Validation Study</h3>
+            <p>Screen 2,000 children; run STARD-2015 blinded validation (≥600 children vs physiotherapists, targeting sensitivity ≥85%, specificity ≥75%, MAE ≤8°).</p>
+          </div>
+          <div class="card">
+            <b>Months 7–9</b>
+            <h3>Infant Model &amp; eCHIS Link</h3>
+            <p>Release open infant-tuned pose &amp; ML model (keeping rules safety floor); demonstrate CHT/eCHIS &amp; KHIS/DHIS2 interoperability.</p>
+          </div>
+          <div class="card">
+            <b>Months 10–12</b>
+            <h3>2-County Scale &amp; DPG</h3>
+            <p>150 active CHPs, 6,000 children screened across 2 counties, ≥70% 30-day RED referral completion, 20 OSS contributors, and Digital Public Good application.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN SOURCE BAND -->
+    <section>
+      <div class="wrap">
+        <div class="oss-band">
+          <div style="max-width:680px">
+            <span class="kicker">Digital Public Good commitment</span>
+            <h2>100% Open Source (MIT). Free forever for public health.</h2>
+            <p style="margin:0">All source code, evaluation tools, documentation, and future infant-tuned model weights are openly licensed so ministries of health, NGOs, and researchers everywhere can audit, deploy, and adapt HatuaAI.</p>
+          </div>
+          <div class="btn-row" style="margin:0">
+            <a class="btn btn-primary" href="open-source.html">Architecture &amp; DPG Governance</a>
+            <a class="btn btn-secondary" href="https://github.com/MrLarry22/hatua-ai" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM & PARTNERS -->
+    <section id="team" class="section-white">
+      <div class="wrap">
+        <span class="kicker">Leadership &amp; collaboration</span>
+        <h2>Team, clinical leadership &amp; partners</h2>
+        <div class="grid grid-4">
+          <div class="card member">
+            <div class="avatar" aria-hidden="true">PL</div>
+            <h3>Paul Lawrence</h3>
+            <span class="role">Founder &amp; CEO · Lead Full-Stack &amp; AI Engineer</span>
+            <p class="small muted" style="margin-top:10px">First-generation university student living with contractures; builds offline-first mobile &amp; on-device AI systems.</p>
+          </div>
+          <div class="card member">
+            <div class="avatar empty" aria-hidden="true">CCO</div>
+            <h3><span class="placeholder">{PLACEHOLDER: Co-founder Name}</span></h3>
+            <span class="role">Co-founder &amp; Chief Clinical Officer</span>
+            <p class="small muted" style="margin-top:10px">Registered paediatric physiotherapist leading threshold sign-off, safeguarding, and STARD-2015 clinical validation.</p>
+          </div>
+          <div class="card member">
+            <div class="avatar empty" aria-hidden="true">ML</div>
+            <h3><span class="placeholder">{PLACEHOLDER: ML Engineer Name}</span></h3>
+            <span class="role">Computer Vision &amp; ML Engineer</span>
+            <p class="small muted" style="margin-top:10px">Leads infant pose fine-tuning, temporal kinematic modelling, and mobile quantization.</p>
+          </div>
+          <div class="card member">
+            <div class="avatar empty" aria-hidden="true">CH</div>
+            <h3><span class="placeholder">{PLACEHOLDER: Partnerships Lead}</span></h3>
+            <span class="role">Community Health &amp; County Partnerships</span>
+            <p class="small muted" style="margin-top:10px">Coordinates CHP training, Community Health Unit supervision, and county referral pathways.</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top:36px">Confirmed clinical, county &amp; community partners</h3>
+        <p class="small muted">Only organisations that have confirmed collaboration in writing are listed here prior to submission:</p>
+        <div class="grid grid-3" style="margin-top:14px">
+          <div class="logo-slot"><span class="placeholder">{PLACEHOLDER: Partner Physiotherapy / Hospital Rehab Unit — Written LoS}</span></div>
+          <div class="logo-slot"><span class="placeholder">{PLACEHOLDER: County Dept. of Health Community Health Unit — Written LoS}</span></div>
+          <div class="logo-slot"><span class="placeholder">{PLACEHOLDER: Caregiver / Disability Inclusion Organisation (OPD) — Written LoS}</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap split">
+        <div>
+          <span class="kicker">Partner with us</span>
+          <h2>Let's reach every child in time.</h2>
+          <p>We welcome county health departments, paediatric physiotherapists, disability organisations, researchers, and open-source contributors.</p>
+        </div>
+        <div class="card">
+          <dl class="facts">
+            <dt>Company</dt>
+            <dd><span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:hello@hatua-ai.org"><span class="placeholder">{PLACEHOLDER: paul@hatua-ai.org}</span></a></dd>
+            <dt>Phone</dt>
+            <dd><span class="placeholder">{PLACEHOLDER: +254 7XX XXX XXX}</span></dd>
+            <dt>Location</dt>
+            <dd><span class="placeholder">{PLACEHOLDER: Town / County}</span>, Kenya</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/img/logo.svg" alt="" width="32" height="32" />
+            <span>HatuaAI</span>
+          </div>
+          <p>© 2026 <span class="placeholder">{PLACEHOLDER: Hatua Health Technologies Limited}</span>.<br/>Registered in Kenya · Company No. <span class="placeholder">{PLACEHOLDER: PVT-XXXXXXX}</span>.</p>
+        </div>
+        <div>
+          <h2>Product &amp; Code</h2>
+          <ul>
+            <li><a href="https://app.hatua-ai.org/app/index.html" target="_blank" rel="noopener">Live Screening PWA</a></li>
+            <li><a href="https://app.hatua-ai.org/dashboard/index.html" target="_blank" rel="noopener">County Referral Dashboard</a></li>
+            <li><a href="open-source.html">Open-Source &amp; FHIR Architecture</a></li>
+            <li><a href="https://github.com/MrLarry22/hatua-ai" target="_blank" rel="noopener">GitHub Repository (MIT)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Trust &amp; Governance</h2>
+          <ul>
+            <li><a href="safeguarding.html">Child Safeguarding &amp; Clinical Safety</a></li>
+            <li><a href="privacy.html">Privacy &amp; Kenya DPA 2019 Notice</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer small">
+        <strong>Medical Disclaimer:</strong> HatuaAI is a community screening and referral decision-support aid, not a diagnostic medical device. All RED and clinical concerns must be evaluated by a qualified physiotherapist or medical practitioner.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
